@@ -10,7 +10,7 @@ The example kotlin app with open-source bluetooth library crashes on call back t
 
 **Is there a kotlin example app from android developers?**
 
-# Kable Open-Source Kotlin
+## Kable Open-Source Kotlin
 (https://github.com/JuulLabs/kable)
 
 Open-source kotlin was successful after setting filter to null
