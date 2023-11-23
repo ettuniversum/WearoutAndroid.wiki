@@ -13,7 +13,15 @@ The example kotlin app with open-source bluetooth library crashes on call back t
 ## Kable Open-Source Kotlin
 (https://github.com/JuulLabs/kable)
 
-Open-source kotlin was successful after setting filter to null.
+Open-source kotlin was successful after setting SensorTag.Scanner.filters to null; in SensorTag.kt
 
-SensorViewModel is crashing. The period slider is rendered and the display reads "Connected" before crashing.
+SensorViewModel is crashing. The period slider is rendered and the display reads "Connecting" before crashing.
+
+* SensorActivity.OnCreate() appears to be functioning properly
+   * Call from ComponentActivity to SensorViewModel
+* SensorViewModel constructor
+     - autoconnect - success
+     - perio
+
+
 
