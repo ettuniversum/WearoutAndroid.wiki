@@ -1,0 +1,9 @@
+# Welcome to the WearoutAndroid Notes Page
+
+## BLE Bluetooth Connectivity Java Android App
+
+The Android Developer bluetooth java example is out of date. Attempted to resolve gradle and java SDK versions to the latest, upon update the gradle version required for bluetooth scanning permissions for Android 13 Teramisu phone results in Java SDK being deprecated
+
+## BLE Bluetooth Kotlin Android App
+
+The example kotlin app with open-source bluetooth library crashes on call back to the open-source library
