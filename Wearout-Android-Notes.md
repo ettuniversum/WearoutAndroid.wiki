@@ -21,7 +21,8 @@ SensorViewModel is crashing. The period slider is rendered and the display reads
    * Call from ComponentActivity to SensorViewModel
 * SensorViewModel constructor
      - autoconnect - success
-     - perio
+     ....
+     - init var data; [scan](https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/scan.html) is appending to a list. Not to be confused with scanning on BLE. 
 
 
 
