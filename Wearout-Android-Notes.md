@@ -7,3 +7,5 @@ The Android Developer bluetooth java example is out of date. Attempted to resolv
 ## BLE Bluetooth Kotlin Android App
 
 The example kotlin app with open-source bluetooth library crashes on call back to the open-source library
+
+**Is there a kotlin example app from android developers?**
